@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future - Lihat Takdir Anda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars-bg"></div>
+    
+    <div class="app-container">
+
+        <div class="portal-card" id="question-portal">
+            <header>
+                <h1>FUTURE 🔮</h1>
+                <p>Tanyakan satu pertanyaan pada takdir...</p>
+            </header>
+            
+            <div class="input-area">
+                <input type="text" id="questionInput" placeholder="Contoh: Akankah saya beruntung minggu ini?">
+                <button id="predictButton">
+                    <span>Lihat Takdirmu</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="portal-card hidden" id="loading-state">
+            <div class="spinner"></div>
+            <h2>Menerawang Takdir...</h2>
+            <p>Langit sedang berkonsultasi...</p>
+        </div>
+
+        <div class="portal-card hidden" id="result-portal">
+            <header>
+                <h3>Pertanyaanmu:</h3>
+                <p id="user-question-display">...</p>
+            </header>
+
+            
+            <div class="prophecy-area">
+                <div class="line"></div>
+                <h2>Takdir Menjawab:</h2>
+                <p id="prophecy-answer-display">...</p>
+                <div class="line"></div>
+            </div>
+
+            <button id="resetButton">
+                <span>Tanya Lagi</span>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
